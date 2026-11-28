@@ -1,0 +1,18 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+tmp/
+*.bak
+*.orig
+
+# Local environment (never commit secrets)
+.env
+.env.*
