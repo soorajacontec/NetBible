@@ -107,17 +107,6 @@ npx serve .          # Node.js
 php -S localhost:8080
 ```
 
-## Deploying to GitHub Pages
-
-1. Push this repository to GitHub.
-2. Open the repository’s **[Settings → Pages](https://github.com/soorajacontec/NetBible/settings/pages)**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-4. After a minute the app is live at **<https://soorajacontec.github.io/NetBible/>**.
-
-All paths are relative, and a `.nojekyll` file is included, so the app works from a sub-path with no configuration. GitHub Pages serves over HTTPS, so the app can be installed and used offline.
-
-> **Updating a deployed version:** offline caching is versioned by the `CACHE` name in `sw.js`. Bump it (for example `netbible-v29` → `netbible-v30`) whenever you change files, so returning visitors pick up the new version.
-
 ## Project structure
 
 ```text
